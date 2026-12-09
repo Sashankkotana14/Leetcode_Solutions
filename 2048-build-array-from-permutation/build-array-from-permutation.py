@@ -1,12 +1,11 @@
 class Solution(object):
     def buildArray(self, nums):
+        l=[]
+        for i in range(0,len(nums)):
+            l.append(nums[nums[i]])
+        return l    
         
-        ans=[]
-        n=len(nums)
-        for i in range(0,n):
-            ans.append(nums[nums[i]])
-        return ans    
-                    
+        
 
         
         
