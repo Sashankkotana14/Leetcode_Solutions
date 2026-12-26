@@ -1,9 +1,6 @@
-class Solution(object):
-    def missingNumber(self, nums):
-        
-        nums.sort()
-        n=len(nums)
-        for i in range(0,n+1):
+class Solution:
+    def missingNumber(self, nums: list[int]) -> int:
+        for i in range(0,len(nums)+1):
             if i not in nums:
                 return i
         
