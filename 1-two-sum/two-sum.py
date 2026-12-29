@@ -3,9 +3,13 @@ class Solution:
         l=[]
         for i in range(0,len(nums)):
             for j in range(i+1,len(nums)):
-                if nums[i]+nums[j]==target:
-                    l.append(i)
-                    l.append(j)
+                if (nums[i]+nums[j])==target:
+                    if i not in l:
+                        if j not in l:
+
+                           l.append(i)
+                           l.append(j)
         return l            
+                
 
         
