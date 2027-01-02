@@ -5,14 +5,36 @@
 #         self.next = next
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        prev=None
-        curr=head
-        while curr is not None:
-            next_node=curr.next
-            curr.next=prev
-            prev=curr
-            curr=next_node
-        return prev    
+
+        nums=[]
+        temp=head
+        while temp:
+            nums.append(temp.val)
+            temp=temp.next
+        le=0    
+        l=0
+        r=len(nums)-1
+        while l<r:
+            le=nums[l]
+            nums[l]=nums[r]
+            nums[r]=le
+            l+=1
+            r-=1
+        temp=head
+        for i in range(0,len(nums)):
+            temp.val=nums[i]
+            temp=temp.next
+        return head          
+
+
+
+
+
+
+
+        
+            
+
 
 
 
